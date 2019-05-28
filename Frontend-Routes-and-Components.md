@@ -3,23 +3,19 @@ Our components are organized as follows:
 
 * `Root`
   - `App`
-    - `Header`
     - (main component goes here)
-    - `Footer`
 
 The following routes, defined in App, will render components nested under the main component:
 
 * `/`
-  - `Splash`
-* `/login`
-  - `SessionForm`
+  - `MainPage`
 * `/signup`
-  - `SessionForm`
-* `/`
-  - `UserChannels`
-  - `DirectMessages`
-  - `MainChat`
+  - `Signup`
+* `/signin`
+  - `Login`
 * `/channels`
-  - `Channels`
-* `/users/:userId`
-  - `Profile`
+  - `ChannelIndex`
+* `/channels/new`
+  - `CreateChannel`
+* `/dms/new`
+  - `DMUsers`
